@@ -5,12 +5,9 @@
 **Designed by Amartya Rishi**  
 **Published by VISION & Co. | India | 2026**
 
-VISION Matrix is a geometric modular display typeface
+Vision Matrix is a geometric modular display typeface
 inspired by computational vision, photography, digital
 imaging, optical systems and mathematical precision.
-
-Developed with AI assistance under the creative
-direction of Amartya Rishi.
 
 ## Design Philosophy
 
@@ -28,7 +25,7 @@ direction of Amartya Rishi.
 | Family | VISION Matrix |
 | Style | Regular |
 | Designer | Amartya Rishi |
-| Foundry | VISION & Co. |
+| Foundry | Vision & Co. | www.visionandco.in
 | Version | 1.0.0 |
 | Format | TrueType |
 | Origin | India |
@@ -57,9 +54,7 @@ and refresh the font cache.
 - Scientific visualisation
 - Research posters
 - Conference presentations
-- Dissertations and theses
 - Computational graphics
-- Educational projects
 
 ## Licence
 
@@ -74,14 +69,14 @@ See [LICENSE](LICENSE) for complete terms.
 
 ## Citation
 
-Rishi, A. (2026). VISION Matrix (Version 1.0.0)
+Rishi, A. (2026). Vision Matrix (Version 1.0.0)
 [Typeface]. VISION & Co., India.
 
 ## Credits
 
 Designer and Creative Direction: Amartya Rishi
 
-Publisher: VISION & Co.
+Publisher: | Vision & Co. | www.visionandco.in
 
 Copyright © 2026 Amartya Rishi.
 
