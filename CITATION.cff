@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite this typeface if used in research."
+title: "VISION Matrix"
+authors:
+  - family-names: Rishi
+    given-names: Amartya
+    affiliation: "VISION & Co."
+version: "1.0.0"
+date-released: 2026-12-16
+type: software
+repository-code: "https://github.com/amartyarishi/vision-matrix"
+url: "https://github.com/amartyarishi/vision-matrix"
+keywords:
+  - typography
+  - typeface
+  - pixel-font
+  - computational-vision
+  - scientific-visualisation
+  - geometric-design
